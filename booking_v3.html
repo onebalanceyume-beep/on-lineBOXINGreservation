@@ -95,7 +95,7 @@
   <!-- 日付 -->
   <section class="card first" id="calCard">
     <h2>日付を選ぶ</h2>
-    <p class="note">ご希望の日をタップしてください。</p>
+    <p class="note">ご希望の日をタップしてください。<br>※日曜・祝日・お盆・年末年始はお休みです。</p>
     <div id="calBody">
       <div class="loading">空き状況を読み込んでいます…</div>
     </div>
@@ -172,6 +172,16 @@ const today=new Date();today.setHours(0,0,0,0);
 let view=new Date(today.getFullYear(),today.getMonth(),1);
 let occMap={},selDate=null,selStart=null;
 
+// ▼ 定休日設定（日曜・祝日・お盆・年末年始）はここを編集する
+const CLOSED_FIXED_MMDD=['08-13','08-14','08-15','12-30','12-31','01-01','01-02','01-03','01-04','01-05'];
+let holidays={};
+function isClosedDay(date,key){
+  if(date.getDay()===0)return true;
+  if(holidays[key])return true;
+  if(CLOSED_FIXED_MMDD.indexOf(key.slice(5))!==-1)return true;
+  return false;
+}
+
 function fmtKey(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
 function pad(n){return String(n).padStart(2,'0');}
 function hhmm(min){return pad(Math.floor(min/60))+':'+pad(min%60);}
@@ -185,6 +195,10 @@ async function init(){
       const res=await fetch(CONFIG.GAS_URL+'?action=getBusy&days='+CONFIG.DAYS_AHEAD,{method:'GET'});
       const data=await res.json();occMap=data.occupied||{};
     }
+  }catch(e){}
+  try{
+    const hres=await fetch('https://holidays-jp.github.io/api/v1/date.json');
+    holidays=await hres.json();
   }catch(e){}
   renderCalShell();renderCal();
 }
@@ -210,7 +224,7 @@ function renderCal(){
     const c=document.createElement('button');c.className='cal-cell';c.textContent=d;
     if(date.getDay()===0)c.classList.add('sun');
     if(date.getDay()===6)c.classList.add('sat');
-    if(!inRange(date)||!dayHasSlot(key)){c.classList.add('disabled');c.disabled=true;}
+    if(!inRange(date)||isClosedDay(date,key)||!dayHasSlot(key)){c.classList.add('disabled');c.disabled=true;}
     else{c.classList.add('open');c.onclick=()=>pickDay(date,key,c);}
     g.appendChild(c);
   }
