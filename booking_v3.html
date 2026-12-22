@@ -6,9 +6,9 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<title>オンライン個別指導｜ご予約</title>
-<link rel="apple-touch-icon" href="logo.png">
-<link rel="icon" href="logo.png">
+<title>オンラインボクシング｜ご予約</title>
+<link rel="apple-touch-icon" href="icon.png?v=1222b">
+<link rel="icon" href="icon.png?v=1222b">
 <style>
   :root{--red:#DB444C;--red-dark:#c0343c;--blue:#5BB9CD;--blue-dark:#3a9bb0;--pink:#fbeaec;--ink:#222;--muted:#999;--line:#eee;}
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;margin:0;padding:0;}
@@ -87,13 +87,19 @@
 <div class="wrap">
 
   <header class="appbar">
-    <img class="logo" src="logo.png" alt="ONE BALANCE BOXING">
-    <h1>オンライン個別指導</h1>
+    <img class="logo" src="logo_gym.webp?v=1222b" alt="ワンバランスボクシングジム" style="width:240px;height:auto">
+    <h1>オンラインボクシング</h1>
     <p class="sub">画面ごしに、あなただけのレッスン。<br>たった40分で一気に変わります。</p>
   </header>
 
+  <section class="card first" id="prepCard">
+    <h2>ご用意いただくもの</h2>
+    <p style="font-size:15px;font-weight:900;color:var(--red);margin:6px 0">ご自宅の中で大丈夫です（リビング・寝室など）</p>
+    <p style="font-size:13px;line-height:2">・スマホまたはパソコン（全身が映る位置に立てかける）<br>・公式LINE（ビデオ通話を使います）<br>・畳2枚ほどのスペース<br>・動きやすい服装、飲み物</p>
+  </section>
+
   <!-- 日付 -->
-  <section class="card first" id="calCard">
+  <section class="card" id="calCard">
     <h2>日付を選ぶ</h2>
     <p class="note">ご希望の日をタップしてください。<br>※日曜・祝日・お盆・年末年始はお休みです。</p>
     <div id="calBody">
@@ -138,6 +144,7 @@
     <div class="mail-notice" style="background:#e7f7ec;color:#1a7a3a;"><b>当日のためのお願い</b><br>レッスンは公式LINEのビデオ通話で行います。当日スムーズにおつなぎできるよう、今すぐ公式LINEを友だち追加してください。</div>
     <a class="btn-line" id="lineAddBtn" href="#" target="_blank" rel="noopener">公式LINEを友だち追加する</a>
     <div class="mail-notice" style="background:#fbeaec;color:#b93940;"><b>当日のレッスンの受け方</b><br>① お時間の少し前にスマホで公式LINEを開いてお待ちください<br>② トレーナーから公式LINEに通話のご案内が届きます<br>③ 届いたメッセージの通話ボタンをタップするとレッスン開始です</div>
+    <div class="mail-notice"><b>ご用意いただくもの</b><br>ご自宅の中で大丈夫です。<br>・スマホまたはパソコン（全身が映る位置に）<br>・畳2枚ほどのスペース<br>・動きやすい服装、飲み物</div>
     <div class="mail-notice">✉ 確認メールが届かない場合は迷惑メールフォルダをご確認ください。<br>キャンセルはメール内のボタンから行えます。</div>
     <p class="note center" style="margin-top:18px;"><b>お支払いについて</b><br>下記よりお支払いをお願いします。当日は公式LINEのビデオ通話でおつなぎします。</p>
     <a class="cta" id="payBtn" href="#" target="_blank" rel="noopener" style="text-decoration:none;text-align:center;">お支払いに進む</a>
@@ -283,7 +290,7 @@ document.getElementById('submit').onclick=async function(){
 };
 
 function showComplete(slotLabel,name){
-  ['calCard','timeCard','formCard'].forEach(id=>document.getElementById(id).classList.add('hidden'));
+  ['prepCard','calCard','timeCard','formCard'].forEach(id=>document.getElementById(id).classList.add('hidden'));
   document.getElementById('bookingInfo').innerHTML=
     '<div class="info-row"><span class="k">日時</span><span class="v">'+slotLabel+'</span></div>'+
     '<div class="info-row"><span class="k">お名前</span><span class="v">'+name+' 様</span></div>'+
