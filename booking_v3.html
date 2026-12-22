@@ -130,7 +130,7 @@
     <div class="mail-notice" style="background:#fbeaec;color:#b93940;"><b>当日のレッスンの受け方</b><br>① お時間の少し前にスマホで公式LINEを開いてお待ちください<br>② トレーナーから公式LINEに通話のご案内が届きます<br>③ 届いたメッセージの通話ボタンをタップするとレッスン開始です</div>
     <div class="mail-notice"><b>ご用意いただくもの</b><br>ご自宅の中で大丈夫です。<br>・スマホまたはパソコン（全身が映る位置に）<br>・畳2枚ほどのスペース<br>・動きやすい服装、飲み物</div>
     <div class="mail-notice">✉ 確認メールが届かない場合は迷惑メールフォルダをご確認ください。<br>キャンセルはメール内のボタンから行えます。</div>
-    <p class="note center" style="margin-top:18px;"><b>お支払いについて</b><br>前払いです。下記（BASE）からお支払いください。<br>クレジットカード・PayPayなどが使えます。</p>
+    <p class="note center" style="margin-top:18px;"><b>お支払いについて</b><br>前払いです。下記のカード決済からお支払いください。<br>クレジットカード・Google Payなどが使えます。</p>
     <a class="cta" id="payBtn" href="#" target="_blank" rel="noopener" style="text-decoration:none;text-align:center;">お支払いに進む</a>
     <p class="note center" style="font-size:11px;margin-top:8px;margin-bottom:0;">※すでにお支払い済みの方・直接お申し込みの方は、このボタンは無視してください。</p>
     <a class="btn-line" id="lineBtn" href="#" target="_blank" rel="noopener">公式LINEで問い合わせ</a>
@@ -143,7 +143,7 @@
 const CONFIG = {
   GAS_URL: 'https://script.google.com/macros/s/AKfycbxMj-rJWAsNiUr5XawVPkNdhHFnicHAtf24xTNhoVLjhTNZbj2OHo2b_gtUiyD5wXYp/exec',
   LINE_URL: 'https://lin.ee/OIJ8B6h',
-  BASE_PAYMENT_URL: 'https://onebalance.shopselect.net/items/143522384',
+  PAYMENT_URL: 'https://buy.stripe.com/00wdRabe93owe285D7ffy0C',
   START_MIN: 9*60,        // 受付開始 09:00
   LAST_START_MIN: 21*60,  // 最終開始 21:00
   STEP_MIN: 30,           // 30分刻み
@@ -279,7 +279,7 @@ function showComplete(slotLabel,name){
     '<div class="info-row"><span class="k">日時</span><span class="v">'+slotLabel+'</span></div>'+
     '<div class="info-row"><span class="k">お名前</span><span class="v">'+name+' 様</span></div>'+
     '<div class="info-row"><span class="k">形式</span><span class="v">公式LINEビデオ通話（40分）</span></div>';
-  document.getElementById('payBtn').href=CONFIG.BASE_PAYMENT_URL;
+  document.getElementById('payBtn').href=CONFIG.PAYMENT_URL;
   document.getElementById('lineBtn').href=CONFIG.LINE_URL;
   document.getElementById('lineAddBtn').href=CONFIG.LINE_URL;
   document.getElementById('doneCard').classList.remove('hidden');
