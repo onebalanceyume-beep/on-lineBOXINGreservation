@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>オンラインボクシング｜ONE-BALANCE BOXING GYM</title>
+<meta name="description" content="自宅の中で受けられる、マンツーマンのオンラインボクシング。公式LINEのビデオ通話で40分。スマホかパソコンがあればOK。">
+<link rel="apple-touch-icon" href="icon.png?v=1224a">
+<link rel="icon" href="icon.png?v=1224a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="オンラインボクシング">
+<meta name="theme-color" content="#0d0d0d">
+<style>
+:root{--red:#DD0B1B;--gold:#C9A227;--black:#0d0d0d;--pad:clamp(20px,5vw,64px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--black);color:#fff;font-family:'Helvetica Neue',Helvetica,Arial,'Hiragino Sans','Noto Sans JP',sans-serif;touch-action:manipulation;overflow-x:hidden;word-break:keep-all;overflow-wrap:break-word}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+h1,h2{margin:0;font-weight:700}
+section[id]{scroll-margin-top:64px}
+.sec{padding:clamp(56px,9vw,120px) var(--pad)}
+.eyebrow{font-size:clamp(11px,1.2vw,14px);letter-spacing:4px;font-weight:700}
+.gold{color:var(--gold)}.red{color:var(--red)}
+h2.big{font-size:clamp(34px,6vw,64px);line-height:1.05;letter-spacing:-1px;margin:12px 0 clamp(32px,5vw,64px)}
+.white{background:#fff;color:#111}
+/* header */
+.hd{display:flex;align-items:center;justify-content:space-between;padding:0 var(--pad);height:64px;border-bottom:1px solid #2a2a2a;position:sticky;top:0;background:var(--black);z-index:10}
+.hd .logo{font-size:clamp(11px,1.4vw,16px);font-weight:700;letter-spacing:3px;color:var(--gold)}
+.hd nav{display:flex;align-items:center;gap:32px;font-size:13px;letter-spacing:3px;font-weight:700}
+.hd nav .btn-s{background:var(--red);padding:12px 24px}
+@media(max-width:760px){.hd nav a:not(.btn-s){display:none}.hd nav .btn-s{padding:10px 16px;font-size:12px;letter-spacing:2px}}
+/* hero */
+.hero{position:relative;min-height:clamp(560px,62vw,760px);overflow:hidden;display:flex;align-items:center}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+@media(max-width:760px){.hero img.bg{object-position:72% 40%}}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,13,13,.94) 0%,rgba(13,13,13,.72) 50%,rgba(13,13,13,.1) 100%)}
+.hero .in{position:relative;padding:48px var(--pad);display:flex;flex-direction:column;gap:clamp(14px,2vw,24px)}
+.tagr{align-self:flex-start;background:var(--red);padding:8px 16px;font-weight:700;font-size:clamp(14px,1.8vw,22px);letter-spacing:2px}
+.hero h1{font-size:clamp(54px,11.5vw,148px);line-height:.92;letter-spacing:-.03em}
+.hero .bar{width:96px;height:4px;background:var(--gold)}
+.hero .jp{font-size:clamp(20px,2.4vw,30px);font-weight:700}
+.hero p{margin:0;font-size:clamp(15px,1.7vw,20px);line-height:1.7;color:#e6e6e6}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:8px}
+.btn{display:inline-block;padding:20px 36px;font-size:clamp(14px,1.4vw,16px);font-weight:700;letter-spacing:3px;text-align:center}
+.btn.r{background:var(--red)}
+.btn.o{border:2px solid var(--gold);color:var(--gold);padding:18px 34px}
+.pill{display:inline-block;background:#fff;color:#111;border-radius:99px;padding:8px 18px;font-size:clamp(13px,1.4vw,16px);font-weight:700;align-self:flex-start}
+.pill b{color:var(--red)}
+.band{background:var(--gold);color:var(--black);padding:18px var(--pad);display:flex;gap:clamp(12px,4vw,48px);font-size:clamp(11px,1.2vw,14px);font-weight:700;letter-spacing:4px;justify-content:center;flex-wrap:wrap;text-align:center}
+/* concept */
+.two{display:flex;flex-wrap:wrap;gap:clamp(28px,5vw,64px);align-items:center}
+.two>*{flex:1 1 320px;min-width:0}
+.two img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.concept h2{font-size:clamp(34px,5.4vw,64px);line-height:1.05;letter-spacing:-1px;margin:14px 0}
+.concept .lead{font-size:clamp(20px,2.4vw,26px);font-weight:700;margin-bottom:14px}
+.concept p{margin:0;font-size:clamp(15px,1.5vw,17px);line-height:1.9;color:#444}
+.rows{margin-top:20px}
+.row{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid #ddd}
+.row:last-child{border-bottom:1px solid #ddd}
+.row span:first-child{font-size:13px;letter-spacing:3px;font-weight:700;width:96px;flex:none}
+.row span:last-child{font-size:15px;line-height:1.6}
+/* trainer */
+.tr-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+@media(max-width:760px){.tr-grid{grid-template-columns:minmax(0,1fr)}}
+.tr{background:#161616;min-width:0}
+.tr img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 22%}
+@media(min-width:761px){.tr img{aspect-ratio:1/1}}
+.tr .b{padding:28px 24px 36px;display:flex;flex-direction:column;gap:12px}
+.tr .k{font-size:12px;letter-spacing:4px;color:var(--gold);font-weight:700}
+.tr .n{font-size:clamp(24px,2.6vw,30px);font-weight:700}
+.tr p{margin:0;font-size:15px;line-height:1.8;color:#ccc}
+.tr .ach{font-size:13px;color:#aaa;border-top:1px solid #333;padding-top:14px;margin-top:6px;line-height:1.9}
+/* price */
+#price{background:#111;border-top:1px solid #2a2a2a}
+.pr-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+@media(max-width:900px){.pr-grid{grid-template-columns:minmax(0,1fr)}}
+.pc{border:1px solid #3a3a3a;padding:36px 28px;display:flex;flex-direction:column;gap:14px}
+.pc.t{border:2px solid var(--red);background:#161616}
+.pc.s{border:2px solid var(--gold);background:linear-gradient(135deg,#2a2208 0%,#0d0d0d 70%)}
+.pc .k{font-size:13px;letter-spacing:4px;font-weight:700;color:var(--red)}
+.pc.s .k{color:var(--gold)}
+.pc .nm{font-size:18px;font-weight:700}
+.big-n{display:flex;align-items:baseline;gap:6px}
+.big-n small{font-size:24px;font-weight:700}
+.big-n span{font-size:clamp(56px,8vw,72px);font-weight:700;line-height:1}
+.pc .note{font-size:14px;line-height:1.8;color:#bbb}
+.tk{display:flex;justify-content:space-between;align-items:baseline;padding:12px 0;border-bottom:1px solid #333}
+.tk:last-of-type{border-bottom:0}
+.tk i{font-style:normal;font-size:15px}
+.tk b{font-size:34px}.tk b small{font-size:16px;margin-right:2px}
+/* gym */
+.gy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.gy img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 30%}
+@media(max-width:600px){.gy{grid-template-columns:minmax(0,1fr)}}
+/* book */
+#book{background:var(--red)}
+#book h2{font-size:clamp(60px,12vw,96px);line-height:.98;letter-spacing:-3px;margin:12px 0 40px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-bottom:44px}
+@media(max-width:700px){.steps{grid-template-columns:minmax(0,1fr);gap:16px}}
+.steps div{border-top:3px solid #fff;padding-top:14px}
+.steps b{display:block;font-size:40px;line-height:1}
+.steps span{display:block;font-size:18px;font-weight:700;margin-top:8px}
+#book .btn.w{background:#fff;color:var(--red);padding:22px 48px;font-size:18px}
+#book .btn.l{border:2px solid #fff;padding:20px 44px;font-size:18px}
+.ft{padding:48px var(--pad);font-size:14px;line-height:1.9;color:#bbb}
+.ft b{color:var(--gold);letter-spacing:3px}
+.ft a{color:#ddd;text-decoration:underline}
+@media(max-width:600px){.btn{width:100%}}
+
+.hd .logo img{height:40px;width:auto}
+a,button{touch-action:manipulation}
+.hero .shade{background:linear-gradient(90deg,rgba(13,13,13,.92) 0%,rgba(13,13,13,.62) 55%,rgba(13,13,13,.15) 100%)}
+.hero h1{font-size:clamp(54px,10vw,128px)}
+.ok{display:inline-block;background:var(--red);font-size:clamp(20px,3vw,30px);font-weight:700;padding:10px 18px;margin:0 0 28px}
+.prep{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+@media(max-width:900px){.prep{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.prep div{border-top:4px solid var(--red);padding-top:14px}
+.prep b{display:block;font-size:20px}
+.prep span{display:block;font-size:14px;line-height:1.7;color:#555;margin-top:6px}
+.who{margin-top:32px;background:#f4f4f4;padding:22px;font-size:15px;line-height:1.9}
+.one{max-width:640px}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+@media(max-width:800px){.flow{grid-template-columns:minmax(0,1fr)}}
+.flow div{border-top:3px solid var(--gold);padding-top:14px}
+.flow b{display:block;font-size:40px;line-height:1;color:var(--gold)}
+.flow span{display:block;font-size:16px;font-weight:700;margin-top:10px;line-height:1.6}
+.old{font-size:15px;color:#aaa;text-decoration:line-through}
+
+/* ===== 12/24 hero: PC・スマホ枠 ===== */
+.hero{min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:clamp(24px,4vw,56px);padding:clamp(40px,6vw,88px) var(--pad);background:var(--black)}
+.hero .in{padding:0;order:1}
+.hero .vis{order:2;position:relative}
+.hero .vis::before{content:"";position:absolute;left:50%;top:50%;width:92%;aspect-ratio:1/1;transform:translate(-45%,-50%);border-radius:50%;background:#5a0a10;z-index:0}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);padding-top:28px;gap:28px}.hero .vis{order:0}.hero .in{order:1}}
+.dev{position:relative;z-index:1;container-type:inline-size;width:100%;aspect-ratio:10/7.2}
+.dev .lap{position:absolute;left:0;top:6%;width:80%}
+.dev .lap .scr{position:relative;background:#111;border-radius:2.2cqw 2.2cqw 0 0;padding:1.6cqw 1.6cqw 2.2cqw;box-shadow:0 2cqw 5cqw rgba(0,0,0,.45)}
+.dev .lap .scr img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;background:#fff;border-radius:.4cqw}
+.dev .lap .base{height:2.4cqw;margin:0 -5%;background:linear-gradient(#e3e5e8,#b9bdc3);border-radius:0 0 2cqw 2cqw;position:relative}
+.dev .lap .base::after{content:"";position:absolute;left:50%;top:0;width:16%;height:40%;transform:translateX(-50%);background:#a4a8ae;border-radius:0 0 1cqw 1cqw}
+.dev .ph{position:absolute;right:0;bottom:0;width:31%;background:#111;border-radius:5.4cqw;padding:1.1cqw;box-shadow:0 2.4cqw 6cqw rgba(0,0,0,.5)}
+.dev .ph .scr,.talk .ph .scr{position:relative;overflow:hidden;background:#fff}
+.dev .ph .scr{border-radius:4.4cqw}
+.dev .ph .scr img,.talk .ph .scr img{width:100%;height:auto;aspect-ratio:9/17.5;object-fit:cover}
+.notch{position:absolute;left:50%;top:2.2%;width:34%;height:3.2%;transform:translateX(-50%);background:#111;border-radius:99px}
+.live{position:absolute;display:flex;align-items:center;gap:.6em;background:rgba(17,17,17,.82);color:#fff;font-weight:700;border-radius:99px;line-height:1;white-space:nowrap}
+.live::before{content:"";width:.55em;height:.55em;border-radius:50%;background:var(--red)}
+.dev .lap .live{left:4cqw;top:3.6cqw;font-size:1.9cqw;padding:.8cqw 1.4cqw}
+.dev .ph .live{left:7%;top:8.5%;font-size:1.6cqw;padding:.7cqw 1.1cqw}
+.end{position:absolute;left:50%;bottom:4%;width:22%;aspect-ratio:1/1;transform:translateX(-50%);border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center}
+.end::after{content:"";width:46%;height:13%;background:#fff;border-radius:99px}
+/* HOW TO：スマホ＋吹き出し */
+.talk{position:relative;container-type:inline-size;max-width:520px;margin:0 auto;padding:9cqw 0 11cqw}
+.talk .ph{position:relative;width:52%;margin:0 auto;background:#111;border-radius:9cqw;padding:1.9cqw;box-shadow:0 3cqw 7cqw rgba(0,0,0,.25)}
+.talk .ph .scr{border-radius:7.4cqw}
+.talk .live{left:7%;top:8.5%;font-size:2.8cqw;padding:1.2cqw 2cqw}
+.bub{position:absolute;z-index:2;font-weight:700;font-size:4.2cqw;line-height:1.35;padding:2.6cqw 4.4cqw;border-radius:6cqw;white-space:nowrap;box-shadow:0 1cqw 3cqw rgba(0,0,0,.12)}
+.bub.q{left:0;top:2cqw;background:#f1f1f1;color:#111}
+.bub.a{right:0;bottom:3cqw;background:var(--red);color:#fff}
+.bub small{display:block;font-size:.6em;letter-spacing:.2em;opacity:.7}
+</style>
+</head>
+<body>
+
+<header class="hd">
+  <div class="logo"><img src="logo_gym.webp?v=1224a" alt="ワンバランスボクシングジム"></div>
+  <nav><a href="#howto">HOW TO</a><a href="#ready">用意するもの</a><a href="#price">料金</a><a class="btn-s" href="booking_v3.html">予約する</a></nav>
+</header>
+
+<section class="hero">
+  <div class="vis">
+    <div class="dev" role="img" aria-label="パソコンとスマートフォンのビデオ通話で、長尾トレーナーが指導している画面（イメージ）">
+      <div class="lap"><div class="scr"><img fetchpriority="high" src="screen_pc.webp?v=1224a" srcset="screen_pc_s.webp?v=1224a 640w, screen_pc.webp?v=1224a 1200w" sizes="(max-width:860px) 80vw, 45vw" width="1200" height="750" alt=""><span class="live">パソコンで通話中</span></div><div class="base"></div></div>
+      <div class="ph"><div class="scr"><img src="screen_phone.webp?v=1224a" srcset="screen_phone_s.webp?v=1224a 400w, screen_phone.webp?v=1224a 720w" sizes="(max-width:860px) 30vw, 17vw" width="720" height="1400" alt=""><span class="notch"></span><span class="live">スマホで通話中</span><span class="end"></span></div></div>
+    </div>
+  </div>
+  <div class="in">
+    <div class="tagr">ご自宅の中でOK</div>
+    <h1>ONLINE<br>BOXING.</h1>
+    <div class="bar"></div>
+    <div class="jp">オンラインボクシング</div>
+    <p>画面ごしに、1対1。<br>ボクシングを“カッコいい”にする。</p>
+    <div class="pill">公式LINEのビデオ通話 <b>40分</b></div>
+    <div class="cta"><a class="btn r" href="booking_v3.html">予約する</a><a class="btn o" href="#ready">用意するもの</a></div>
+  </div>
+</section>
+
+<div class="band"><span>1 ON 1</span><span>自宅でOK</span><span>全国どこからでも</span><span>WEB予約 OK</span></div>
+
+<section id="howto" class="sec white concept">
+  <div class="two">
+    <div><div class="talk" role="img" aria-label="スマートフォンのビデオ通話でやり取りしながら指導している様子（イメージ）">
+      <div class="bub q"><small>YOU</small>肘の位置、これで合ってますか？</div>
+      <div class="ph"><div class="scr"><img loading="lazy" src="screen_phone.webp?v=1224a" srcset="screen_phone_s.webp?v=1224a 400w, screen_phone.webp?v=1224a 720w" sizes="(max-width:760px) 50vw, 260px" width="720" height="1400" alt=""><span class="notch"></span><span class="live">通話中</span><span class="end"></span></div></div>
+      <div class="bub a"><small>COACH</small>脇を締めて。そう、それです！</div>
+    </div></div>
+    <div>
+      <div class="eyebrow red">01 — HOW TO</div>
+      <h2>SEE. TALK.<br>MOVE.</h2>
+      <div class="lead">画面で見て、話して、直す。</div>
+      <p>パソコンでも、スマホでもOK。画面ごしに、その場でやり取りしながら指導します。全ての動きに「なぜ」がある。納得してから、体で覚えます。</p>
+      <div class="rows">
+        <div class="row"><span>SEE</span><span>あなたの動きを画面で確認</span></div>
+        <div class="row"><span>TALK</span><span>直すところを言葉で説明</span></div>
+        <div class="row"><span>MOVE</span><span>その場で一緒に動いて修正</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="ready" class="sec white" style="border-top:1px solid #ddd">
+  <div class="eyebrow red">02 — BEFORE LESSON</div>
+  <h2 class="big">用意するもの。</h2>
+  <div class="ok">ご自宅の中で、大丈夫です。</div>
+  <div class="prep">
+    <div><b>スマホ or パソコン</b><span>全身が映るように、立てかけて置いてください</span></div>
+    <div><b>公式LINE</b><span>ビデオ通話を使います。先に友だち追加をお願いします</span></div>
+    <div><b>畳2枚ほどの場所</b><span>手を伸ばしてもぶつからない広さがあればOK</span></div>
+    <div><b>動きやすい服装</b><span>汗をかくので、飲み物もご用意ください</span></div>
+  </div>
+  <div class="who"><b>「どこで受ければいいの？」</b><br>リビングでも寝室でも、ご自宅の中でOKです。ジムや広い場所は必要ありません。</div>
+</section>
+
+<section id="trainer" class="sec">
+  <div class="eyebrow gold">03 — TRAINER</div>
+  <h2 class="big">MEET YOUR COACH.</h2>
+  <div class="tr one"><img loading="lazy" src="profile.jpg" alt="長尾トレーナー" style="aspect-ratio:3/2;object-position:75% 30%">
+    <div class="b"><div class="k">ONLINE COACH</div><div class="n">長尾 儀弘</div>
+    <p>最初から才能があったわけではありません。遠回りして、考えて、「なぜそうなるのか」を追求してきました。だから、上達の方法を言葉で伝えます。</p>
+    <div class="ach">2005 全日本実業団ボクシング選手権 バンタム級 優勝<br>2006 全日本実業団ボクシング選手権 フェザー級 優勝＆MVP（2階級制覇）<br>2006 全日本社会人選手権 バンタム級 優勝<br>2007 全日本実業団ボクシング選手権 ライト級 優勝＆MVP（3階級制覇・大会初）</div></div></div>
+</section>
+
+<section id="price" class="sec">
+  <div class="eyebrow gold">04 — PRICE</div>
+  <h2 class="big">PRICE.</h2>
+  <div class="pc s one"><div class="k">MONITOR — 5名様限定</div><div class="nm">個別レッスン 40分</div>
+    <div class="old">通常 ¥11,000</div>
+    <div class="big-n"><small>¥</small><span>5,500</span></div>
+    <div class="note">前払い：クレジットカード・Google Payなど</div>
+    <div class="note"><b>モニター参加条件</b><br>・SNS・YouTube等での実績掲載にご同意いただける方<br>・終了後のアンケート、ご感想の提出<br>・本気で上達したい方</div></div>
+</section>
+
+<section class="sec white">
+  <div class="eyebrow red">05 — FLOW</div>
+  <h2 class="big">当日までの流れ。</h2>
+  <div class="flow">
+    <div><b>01</b><span>WEBで日時を選んで予約</span></div>
+    <div><b>02</b><span>公式LINEを友だち追加・お支払いで予約確定</span></div>
+    <div><b>03</b><span>ご自宅で場所とスマホを準備</span></div>
+    <div><b>04</b><span>LINEのビデオ通話でレッスン開始</span></div>
+  </div>
+</section>
+
+<section id="book" class="sec">
+  <div class="eyebrow">06 — BOOKING</div>
+  <h2 style="font-size:clamp(44px,9vw,88px)">今日から、<br>自宅で。</h2>
+  <div class="cta"><a class="btn w" href="booking_v3.html">レッスンを予約する</a><a class="btn l" href="https://lin.ee/OIJ8B6h">公式LINEで相談</a></div>
+</section>
+
+<footer class="ft">
+  <div><b>ONE-BALANCE BOXING GYM</b></div>
+  <div>オンラインボクシング／鳥取県米子市車尾6丁目8-59</div>
+  <div>TEL 0859-49-5275／写真は一部イメージです</div>
+</footer>
+<script>
+if('caches' in window){caches.keys().then(function(ks){ks.forEach(function(k){caches.delete(k)})})}
+if('serviceWorker' in navigator){navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister()})})}
+</script>
+</body>
+</html>
